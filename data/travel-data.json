@@ -1,0 +1,187 @@
+{
+  "destinations": {
+    "Beach": {
+      "summary": "Breathable cotton sundresses, crochet tops, resort shorts, and light linen trousers plus one denim/crochet evening layer.",
+      "recommendedSeasons": [
+        "Summer",
+        "Spring"
+      ],
+      "capsuleItems": [
+        "KLOTH-025",
+        "KLOTH-102",
+        "KLOTH-083",
+        "KLOTH-073",
+        "KLOTH-076",
+        "KLOTH-071",
+        "KLOTH-092",
+        "KLOTH-029",
+        "KLOTH-110",
+        "KLOTH-004",
+        "KLOTH-103",
+        "KLOTH-023"
+      ],
+      "outfitRoles": {
+        "airport": "OUTFIT-024",
+        "sightseeing": [
+          "OUTFIT-020",
+          "OUTFIT-023"
+        ],
+        "casual": [
+          "OUTFIT-018",
+          "OUTFIT-037"
+        ],
+        "dinner": [
+          "OUTFIT-019",
+          "OUTFIT-026"
+        ],
+        "adventure": [
+          "OUTFIT-025"
+        ]
+      },
+      "missingEssentials": [
+        "Waterproof beach slides / flat leather sandals",
+        "Wide-brim sun hat & UV sunglasses",
+        "Woven beach tote bag",
+        "Dedicated swimwear (only red bodysuit KLOTH-017 comes close)"
+      ]
+    },
+    "Mountain": {
+      "summary": "Warm thermal layering with plush faux-fur hoodie, chenille mock-neck, striped chunky knits, corduroy jacket, and sturdy denim/cargos.",
+      "recommendedSeasons": [
+        "Winter",
+        "Autumn"
+      ],
+      "capsuleItems": [
+        "KLOTH-093",
+        "KLOTH-066",
+        "KLOTH-009",
+        "KLOTH-061",
+        "KLOTH-084",
+        "KLOTH-030",
+        "KLOTH-007",
+        "KLOTH-070",
+        "KLOTH-020",
+        "KLOTH-037",
+        "KLOTH-036",
+        "KLOTH-080"
+      ],
+      "outfitRoles": {
+        "airport": "OUTFIT-069",
+        "sightseeing": [
+          "OUTFIT-064",
+          "OUTFIT-065"
+        ],
+        "casual": [
+          "OUTFIT-066",
+          "OUTFIT-072"
+        ],
+        "dinner": [
+          "OUTFIT-067",
+          "OUTFIT-004"
+        ],
+        "adventure": [
+          "OUTFIT-072"
+        ]
+      },
+      "missingEssentials": [
+        "Insulated snow/hiking boots",
+        "Heavy down puffer or waterproof windbreaker coat",
+        "Wool beanie, scarf & gloves",
+        "Thermal base layers"
+      ]
+    },
+    "City holiday": {
+      "summary": "Polished smart-casual city capsule mixing wide-leg trousers, straight denim, tailored blazer, moto jacket, and versatile knits.",
+      "recommendedSeasons": [
+        "Spring",
+        "Autumn",
+        "Winter",
+        "Summer"
+      ],
+      "capsuleItems": [
+        "KLOTH-023",
+        "KLOTH-075",
+        "KLOTH-001",
+        "KLOTH-060",
+        "KLOTH-054",
+        "KLOTH-100",
+        "KLOTH-098",
+        "KLOTH-089",
+        "KLOTH-005",
+        "KLOTH-064",
+        "KLOTH-024",
+        "KLOTH-097"
+      ],
+      "outfitRoles": {
+        "airport": "OUTFIT-073",
+        "sightseeing": [
+          "OUTFIT-007",
+          "OUTFIT-076",
+          "OUTFIT-011"
+        ],
+        "casual": [
+          "OUTFIT-024",
+          "OUTFIT-058"
+        ],
+        "dinner": [
+          "OUTFIT-044",
+          "OUTFIT-049",
+          "OUTFIT-004"
+        ],
+        "adventure": [
+          "OUTFIT-071"
+        ]
+      },
+      "missingEssentials": [
+        "Cushioned all-day walking sneakers",
+        "Crossbody anti-theft day bag",
+        "Evening ankle boots or loafers"
+      ]
+    },
+    "Countryside": {
+      "summary": "Romantic romanticized layers: gingham & toile sundresses, corduroy jacket, cable-knit V-neck, artisanal blouses, and relaxed linen/denim.",
+      "recommendedSeasons": [
+        "Spring",
+        "Autumn",
+        "Summer"
+      ],
+      "capsuleItems": [
+        "KLOTH-114",
+        "KLOTH-008",
+        "KLOTH-043",
+        "KLOTH-107",
+        "KLOTH-039",
+        "KLOTH-084",
+        "KLOTH-103",
+        "KLOTH-046",
+        "KLOTH-110",
+        "KLOTH-031",
+        "KLOTH-095",
+        "KLOTH-033"
+      ],
+      "outfitRoles": {
+        "airport": "OUTFIT-071",
+        "sightseeing": [
+          "OUTFIT-040",
+          "OUTFIT-057"
+        ],
+        "casual": [
+          "OUTFIT-022",
+          "OUTFIT-037"
+        ],
+        "dinner": [
+          "OUTFIT-021",
+          "OUTFIT-043"
+        ],
+        "adventure": [
+          "OUTFIT-072"
+        ]
+      },
+      "missingEssentials": [
+        "Weather-resistant walking boots or clogs",
+        "Structured leather satchel / basket bag",
+        "Lightweight waterproof trench coat"
+      ]
+    }
+  }
+}

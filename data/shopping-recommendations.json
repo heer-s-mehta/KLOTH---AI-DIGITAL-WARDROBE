@@ -1,0 +1,263 @@
+{
+  "repetitiveCategoriesToAvoid": [
+    {
+      "group": "Cream / Ecru / Beige Wide-Leg Trousers",
+      "ownedIds": [
+        "KLOTH-005",
+        "KLOTH-046",
+        "KLOTH-063",
+        "KLOTH-069",
+        "KLOTH-085",
+        "KLOTH-110"
+      ],
+      "reason": "You already own 6 light neutral tailored/cargo trousers covering flowy linen, structured twill, pinstripe, cargos, and dress cuts."
+    },
+    {
+      "group": "Medium-Wash & Straight Blue Denim Jeans",
+      "ownedIds": [
+        "KLOTH-006",
+        "KLOTH-020",
+        "KLOTH-021",
+        "KLOTH-031",
+        "KLOTH-057"
+      ],
+      "reason": "You already own 5 blue casual straight/mom/wide jeans (plus dark carpenter KLOTH-010 & trouser denim KLOTH-064)."
+    },
+    {
+      "group": "Cream / Ivory Pullover Sweaters",
+      "ownedIds": [
+        "KLOTH-001",
+        "KLOTH-004",
+        "KLOTH-034",
+        "KLOTH-039",
+        "KLOTH-066"
+      ],
+      "reason": "You already have 5 cream knits across fine crew, open crochet, mock-neck crop, chenille, and cable-knit."
+    },
+    {
+      "group": "Heather Grey Hoodies & Zip Sweatshirts",
+      "ownedIds": [
+        "KLOTH-022",
+        "KLOTH-053",
+        "KLOTH-093",
+        "KLOTH-116"
+      ],
+      "reason": "4 grey hoodies already cover casual, short-sleeve, cropped, and plush winter variants."
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "SHOP-001",
+      "name": "Clean White Leather Court Sneakers",
+      "category": "Footwear",
+      "priority": "Critical Gap",
+      "priorityTags": [
+        "Versatility",
+        "Everyday basics",
+        "Seasonal essentials"
+      ],
+      "estimatedCostInr": 3500,
+      "potentialNewOutfits": 62,
+      "complementsCount": 78,
+      "sampleOwnedPairings": [
+        "KLOTH-005",
+        "KLOTH-006",
+        "KLOTH-023",
+        "KLOTH-046",
+        "KLOTH-112",
+        "KLOTH-117"
+      ],
+      "whyItAddsValue": "Your collection currently contains 0 pairs of footwear. Clean white leather sneakers immediately complete 60+ partial casual, college, Old Money, Korean, and city travel outfits."
+    },
+    {
+      "id": "SHOP-002",
+      "name": "Classic Black or Dark Brown Leather Loafers",
+      "category": "Footwear",
+      "priority": "High Priority",
+      "priorityTags": [
+        "Versatility",
+        "Workwear",
+        "Seasonal essentials"
+      ],
+      "estimatedCostInr": 3200,
+      "potentialNewOutfits": 44,
+      "complementsCount": 52,
+      "sampleOwnedPairings": [
+        "KLOTH-089",
+        "KLOTH-078",
+        "KLOTH-063",
+        "KLOTH-069",
+        "KLOTH-024",
+        "KLOTH-088"
+      ],
+      "whyItAddsValue": "Essential to unlock all your office, Business Meeting, Old Money, and Korean preppy outfits\u2014especially your houndstooth co-ord (KLOTH-047/078) and pleated skirts."
+    },
+    {
+      "id": "SHOP-003",
+      "name": "Tan Strappy Flat Leather Sandals / Kolhapuris",
+      "category": "Footwear",
+      "priority": "High Priority",
+      "priorityTags": [
+        "Versatility",
+        "Seasonal essentials",
+        "Occasion wear"
+      ],
+      "estimatedCostInr": 1800,
+      "complementsCount": 31,
+      "sampleOwnedPairings": [
+        "KLOTH-025",
+        "KLOTH-083",
+        "KLOTH-091",
+        "KLOTH-102",
+        "KLOTH-087",
+        "KLOTH-109"
+      ],
+      "whyItAddsValue": "You own 7 summer sundresses/rompers and 3 ethnic/Indo-Western pieces but no summer or ethnic sandals; tan slides bridge European Summer and Festive looks."
+    },
+    {
+      "id": "SHOP-004",
+      "name": "Structured Black Crossbody / Shoulder Bag + Tan Belt",
+      "category": "Accessories",
+      "priority": "High Priority",
+      "priorityTags": [
+        "Versatility",
+        "Workwear",
+        "Occasion wear"
+      ],
+      "estimatedCostInr": 2800,
+      "complementsCount": 95,
+      "sampleOwnedPairings": [
+        "KLOTH-100",
+        "KLOTH-089",
+        "KLOTH-005",
+        "KLOTH-064",
+        "KLOTH-097",
+        "KLOTH-099"
+      ],
+      "whyItAddsValue": "With 0 accessories owned, adding one structured everyday shoulder bag and a reversible black/tan belt instantly sharpens proportions on all high-rise trousers and jeans."
+    },
+    {
+      "id": "SHOP-005",
+      "name": "Tailored Camel or Charcoal Long Wool Coat",
+      "category": "Coats",
+      "priority": "Seasonal Gap",
+      "priorityTags": [
+        "Seasonal essentials",
+        "Workwear",
+        "Versatility"
+      ],
+      "estimatedCostInr": 5500,
+      "complementsCount": 42,
+      "sampleOwnedPairings": [
+        "KLOTH-001",
+        "KLOTH-034",
+        "KLOTH-054",
+        "KLOTH-066",
+        "KLOTH-089",
+        "KLOTH-051"
+      ],
+      "whyItAddsValue": "You own 25 sweaters and 7 hoodies but 0 long winter coats\u2014your warmest outerwear is plush hoodie KLOTH-093, leaving winter formal and mountain travel exposed."
+    },
+    {
+      "id": "SHOP-006",
+      "name": "Crisp White & Sky-Blue Tailored Button-Down Poplin Shirt",
+      "category": "Shirts",
+      "priority": "Medium Priority",
+      "priorityTags": [
+        "Workwear",
+        "Versatility",
+        "Everyday basics"
+      ],
+      "estimatedCostInr": 1800,
+      "complementsCount": 36,
+      "sampleOwnedPairings": [
+        "KLOTH-038",
+        "KLOTH-113",
+        "KLOTH-081",
+        "KLOTH-089",
+        "KLOTH-063",
+        "KLOTH-024"
+      ],
+      "whyItAddsValue": "You own 3 polo shirts and 4 knit sweater vests (KLOTH-003, 038, 081, 113) but zero classic crisp button-down shirts to layer under vests or wear to formal business meetings."
+    },
+    {
+      "id": "SHOP-007",
+      "name": "Black Ankle Boots (Block Heel)",
+      "category": "Footwear",
+      "priority": "Medium Priority",
+      "priorityTags": [
+        "Occasion wear",
+        "Seasonal essentials",
+        "Versatility"
+      ],
+      "estimatedCostInr": 3800,
+      "complementsCount": 38,
+      "sampleOwnedPairings": [
+        "KLOTH-099",
+        "KLOTH-098",
+        "KLOTH-097",
+        "KLOTH-088",
+        "KLOTH-095",
+        "KLOTH-036"
+      ],
+      "whyItAddsValue": "Completes all autumn/winter date-night, party, and edgy moto-jacket looks with faux-leather trousers, pleated skirts, and wrap dresses."
+    },
+    {
+      "id": "SHOP-008",
+      "name": "Lightweight Neutral Silk/Cotton Dupatta & Oxidized Silver Jhumkas",
+      "category": "Accessories",
+      "priority": "Occasion Gap",
+      "priorityTags": [
+        "Occasion wear"
+      ],
+      "estimatedCostInr": 1200,
+      "complementsCount": 12,
+      "sampleOwnedPairings": [
+        "KLOTH-087",
+        "KLOTH-109",
+        "KLOTH-055",
+        "KLOTH-091",
+        "KLOTH-083"
+      ],
+      "whyItAddsValue": "Elevates your cotton kurtis (KLOTH-087, KLOTH-109) and floral midi (KLOTH-091) into full wedding-guest and festival-ready Traditional outfits."
+    },
+    {
+      "id": "SHOP-009",
+      "name": "Supportive Running Shoes & Moisture-Wicking Activewear Top/Leggings",
+      "category": "Activewear",
+      "priority": "Occasion Gap",
+      "priorityTags": [
+        "Seasonal essentials",
+        "Everyday basics"
+      ],
+      "estimatedCostInr": 3200,
+      "complementsCount": 6,
+      "sampleOwnedPairings": [
+        "KLOTH-015",
+        "KLOTH-036",
+        "KLOTH-053",
+        "KLOTH-007"
+      ],
+      "whyItAddsValue": "You currently rely on casual tees and flared stretch pants (KLOTH-036) for gym/sports; proper training shoes and technical activewear fill this complete category gap."
+    },
+    {
+      "id": "SHOP-010",
+      "name": "Waterproof Hooded Trench / Rain Jacket",
+      "category": "Coats",
+      "priority": "Seasonal Gap",
+      "priorityTags": [
+        "Seasonal essentials"
+      ],
+      "estimatedCostInr": 2600,
+      "complementsCount": 28,
+      "sampleOwnedPairings": [
+        "KLOTH-031",
+        "KLOTH-041",
+        "KLOTH-002",
+        "KLOTH-094",
+        "KLOTH-037"
+      ],
+      "whyItAddsValue": "Protects your knitwear and cotton blouses during monsoon downpours without adding heavy winter fleece bulk."
+    }
+  ]
+}

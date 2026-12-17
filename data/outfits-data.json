@@ -1,0 +1,4069 @@
+[
+  {
+    "id": "OUTFIT-001",
+    "name": "Milanese Pinstripe & Cream Knit",
+    "title": "Milanese Pinstripe & Cream Knit",
+    "itemIds": [
+      "KLOTH-001",
+      "KLOTH-069"
+    ],
+    "signature": "KLOTH-001|KLOTH-069",
+    "aesthetics": [
+      "Old Money",
+      "Quiet Luxury",
+      "Chic",
+      "Minimalist"
+    ],
+    "occasions": [
+      "Office",
+      "Business meeting",
+      "Brunch",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Old Money Capsule",
+      "Workwear"
+    ],
+    "stylingExplanation": "Drape the fine-knit cream Zara sweater over crisp off-white charcoal-pinstripe pleated trousers for a tonal ivory-on-ivory Old Money silhouette with subtle vertical tailoring.",
+    "layeringAdvice": "Swap KLOTH-001 with KLOTH-100 black open blazer over KLOTH-075 cream tank for warmer meeting rooms.",
+    "accessoryAdvice": "No footwear or accessories owned yet \u2014 complete with tan or black leather loafers, a thin belt, and gold studs.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 10,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-002",
+    "name": "The Micro-Houndstooth Executive Suiting Co-ord",
+    "title": "The Micro-Houndstooth Executive Suiting Co-ord",
+    "itemIds": [
+      "KLOTH-047",
+      "KLOTH-078",
+      "KLOTH-100"
+    ],
+    "signature": "KLOTH-047|KLOTH-078|KLOTH-100",
+    "aesthetics": [
+      "Formal",
+      "Chic",
+      "Old Money",
+      "Quiet Luxury"
+    ],
+    "occasions": [
+      "Office",
+      "Business meeting",
+      "Formal event",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Workwear",
+      "Chic Capsule"
+    ],
+    "stylingExplanation": "Your micro-houndstooth peplum blouse and matching pleated trousers form a seamless tailored two-piece suiting set, anchored cleanly by the jet-black shawl-collar open blazer.",
+    "layeringAdvice": "Wear KLOTH-047 + KLOTH-078 solo indoors so the curved peplum hem and black binding stay visible, adding KLOTH-100 for commute polish.",
+    "accessoryAdvice": "Pair with unowned black pointed-toe pumps or loafers and a structured black work tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-003",
+    "name": "Navy Chevron & Tailored Beige Power Polish",
+    "title": "Navy Chevron & Tailored Beige Power Polish",
+    "itemIds": [
+      "KLOTH-076",
+      "KLOTH-063",
+      "KLOTH-100"
+    ],
+    "signature": "KLOTH-063|KLOTH-076|KLOTH-100",
+    "aesthetics": [
+      "Quiet Luxury",
+      "Old Money",
+      "Formal",
+      "Minimalist"
+    ],
+    "occasions": [
+      "Office",
+      "Business meeting",
+      "Formal event"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Workwear",
+      "Minimalist Capsule"
+    ],
+    "stylingExplanation": "Deep textured navy chevron knit balances the crisp warm-beige tailored dress trousers, creating timeless contrast framed by the longline black shawl blazer.",
+    "layeringAdvice": "Drop the black blazer in summer or warmer offices\u2014the sculpted princess seams on KLOTH-076 hold their own.",
+    "accessoryAdvice": "Missing footwear/accessories: add brown leather loafers or nude block heels and minimal pearl earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-004",
+    "name": "Parisian Ruffle Mock-Neck & Wide Black Tailoring",
+    "title": "Parisian Ruffle Mock-Neck & Wide Black Tailoring",
+    "itemIds": [
+      "KLOTH-054",
+      "KLOTH-089"
+    ],
+    "signature": "KLOTH-054|KLOTH-089",
+    "aesthetics": [
+      "Chic",
+      "Old Money",
+      "Formal",
+      "Korean Fashion",
+      "Coquette"
+    ],
+    "occasions": [
+      "Office",
+      "Dinner date",
+      "Business meeting",
+      "Formal event"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Chic Capsule",
+      "Workwear"
+    ],
+    "stylingExplanation": "The crisp white pleated chiffon-style collar and cuff ruffles on the black mock-neck sweater brighten monochrome wide-leg pleated trousers without needing a separate layered shirt.",
+    "layeringAdvice": "Add KLOTH-056 taupe faux-suede jacket on brisk days to soften the monochrome palette.",
+    "accessoryAdvice": "Finish with unowned black Mary Janes or sleek ankle boots and pearl drops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-005",
+    "name": "Tonal Taupe Suede & Oatmeal Linen Edit",
+    "title": "Tonal Taupe Suede & Oatmeal Linen Edit",
+    "itemIds": [
+      "KLOTH-075",
+      "KLOTH-110",
+      "KLOTH-056"
+    ],
+    "signature": "KLOTH-056|KLOTH-075|KLOTH-110",
+    "aesthetics": [
+      "Quiet Luxury",
+      "Old Money",
+      "Minimalist",
+      "Chic"
+    ],
+    "occasions": [
+      "Office",
+      "Brunch",
+      "Business meeting",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Old Money Capsule",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "High-neck cream Zara tank keeps the neckline clean while warm oatmeal pintuck linen-blend trousers and the mocha faux-suede waterfall jacket create rich tonal depth.",
+    "layeringAdvice": "In mild weather wear KLOTH-075 + KLOTH-110 solo; drape KLOTH-056 open for breezy mornings.",
+    "accessoryAdvice": "Needs unowned tan suede mules or loafers and a tortoiseshell/leather crossbody.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-006",
+    "name": "Black Cuff-Button Knit & Ecru Pintuck Trousers",
+    "title": "Black Cuff-Button Knit & Ecru Pintuck Trousers",
+    "itemIds": [
+      "KLOTH-070",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-046|KLOTH-070",
+    "aesthetics": [
+      "Minimalist",
+      "Quiet Luxury",
+      "Old Money",
+      "Formal"
+    ],
+    "occasions": [
+      "Office",
+      "Business meeting",
+      "College",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Minimalist Capsule",
+      "Workwear"
+    ],
+    "stylingExplanation": "High-contrast monochrome pairing combining the sleek black fine-knit sweater (with subtle cuff buttons) and structured ecru pintuck wide-leg cotton-twill trousers.",
+    "layeringAdvice": "Layer KLOTH-075 cream tank underneath if you want extra warmth without bulk.",
+    "accessoryAdvice": "Complete with unowned black loafers, a slim black leather belt, and small gold hoops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 10,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-007",
+    "name": "Breton Shoulder-Button Knit & Dark Trouser Denim",
+    "title": "Breton Shoulder-Button Knit & Dark Trouser Denim",
+    "itemIds": [
+      "KLOTH-060",
+      "KLOTH-064"
+    ],
+    "signature": "KLOTH-060|KLOTH-064",
+    "aesthetics": [
+      "Old Money",
+      "European Summer",
+      "Chic",
+      "Minimalist"
+    ],
+    "occasions": [
+      "Office",
+      "Brunch",
+      "College",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Old Money Capsule",
+      "Versatile Looks"
+    ],
+    "stylingExplanation": "French maritime Breton stripes with silver shoulder snaps pair effortlessly with clean dark-indigo trouser-cut jeans for elevated smart-casual ease.",
+    "layeringAdvice": "Throw KLOTH-100 black open blazer over the shoulders for crisp smart-casual polish.",
+    "accessoryAdvice": "Unowned white leather sneakers or tan loafers would lock in the Riviera look.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-008",
+    "name": "Charcoal Flared Tailoring & Cream Mock-Neck",
+    "title": "Charcoal Flared Tailoring & Cream Mock-Neck",
+    "itemIds": [
+      "KLOTH-034",
+      "KLOTH-051",
+      "KLOTH-100"
+    ],
+    "signature": "KLOTH-034|KLOTH-051|KLOTH-100",
+    "aesthetics": [
+      "Quiet Luxury",
+      "Minimalist",
+      "Formal",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "Office",
+      "Business meeting",
+      "Dinner date",
+      "Formal event"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Workwear",
+      "Minimalist Capsule"
+    ],
+    "stylingExplanation": "A cropped ribbed cream mock-neck highlights the high waist of pintuck flared charcoal trousers while the longline black shawl blazer creates an elongating vertical frame.",
+    "layeringAdvice": "Switch KLOTH-100 for KLOTH-050 heather grey waterfall cardigan for softer office layering.",
+    "accessoryAdvice": "Pair with unowned pointed ankle boots or sleek black loafers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-009",
+    "name": "Country Club Sky-Blue Polo & Ivory Pleated Trousers",
+    "title": "Country Club Sky-Blue Polo & Ivory Pleated Trousers",
+    "itemIds": [
+      "KLOTH-112",
+      "KLOTH-005"
+    ],
+    "signature": "KLOTH-005|KLOTH-112",
+    "aesthetics": [
+      "Old Money",
+      "Korean Fashion",
+      "Chic",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "College",
+      "Casual outing",
+      "Sports"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside",
+      "Beach"
+    ],
+    "collections": [
+      "Old Money Capsule"
+    ],
+    "stylingExplanation": "Powder sky-blue polo with crisp white contrast collar picks up the soft ivory of pleated wide-leg trousers for an effortless tennis-club summer look.",
+    "layeringAdvice": "Drape KLOTH-001 cream fine-knit sweater loosely around your shoulders if evening winds pick up.",
+    "accessoryAdvice": "Finish with unowned crisp white tennis sneakers and a structured cream shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-010",
+    "name": "Riviera Nautical V-Neck & Slim Stone Chinos",
+    "title": "Riviera Nautical V-Neck & Slim Stone Chinos",
+    "itemIds": [
+      "KLOTH-033",
+      "KLOTH-094"
+    ],
+    "signature": "KLOTH-033|KLOTH-094",
+    "aesthetics": [
+      "Old Money",
+      "European Summer",
+      "Chic",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Office",
+      "College",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday"
+    ],
+    "collections": [
+      "Old Money Capsule",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Deep navy-and-cream striped V-neck pullover balanced by sleek slim-fit warm stone chinos keeps upper volume relaxed and legs streamlined.",
+    "layeringAdvice": "Layer KLOTH-023 white crew tee or KLOTH-101 V-neck tank underneath to peek neatly at the neckline.",
+    "accessoryAdvice": "Needs unowned tan loafers or classic white sneakers and a brown leather belt.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-011",
+    "name": "Seoul Preppy Argyle Vest & Wrap Skort",
+    "title": "Seoul Preppy Argyle Vest & Wrap Skort",
+    "itemIds": [
+      "KLOTH-023",
+      "KLOTH-038",
+      "KLOTH-024"
+    ],
+    "signature": "KLOTH-023|KLOTH-024|KLOTH-038",
+    "aesthetics": [
+      "Korean Fashion",
+      "Vintage",
+      "Old Money",
+      "Chic"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Crisp white Zara boxy tee acts as the base under the chocolate-brown & sky-blue argyle vest, balanced playfully by the structured black wrap skort.",
+    "layeringAdvice": "Add KLOTH-084 espresso corduroy jacket or KLOTH-100 open blazer when temperatures dip.",
+    "accessoryAdvice": "Complete with unowned sheer tights, black loafers with white crew socks, and a mini shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-012",
+    "name": "Slate Cable Vest over White Poplin & Pleated Mini",
+    "title": "Slate Cable Vest over White Poplin & Pleated Mini",
+    "itemIds": [
+      "KLOTH-077",
+      "KLOTH-113",
+      "KLOTH-088"
+    ],
+    "signature": "KLOTH-077|KLOTH-088|KLOTH-113",
+    "aesthetics": [
+      "Korean Fashion",
+      "Chic",
+      "Coquette",
+      "Vintage"
+    ],
+    "occasions": [
+      "Brunch",
+      "College",
+      "Dinner date",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Layered Outfits",
+      "Statement Outfits"
+    ],
+    "stylingExplanation": "Puff bell sleeves from the white poplin blouse peek dramatically out of the dusty slate-blue cable sweater vest, anchored by the warm taupe faux-leather pleated mini skirt.",
+    "layeringAdvice": "Swap KLOTH-077 for KLOTH-023 white crew tee for a simpler daytime campus variation.",
+    "accessoryAdvice": "Style with unowned knee-high brown boots or loafers with crew socks.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-013",
+    "name": "Marled Grey Cropped Cardigan & Faux-Leather Pleated Skirt",
+    "title": "Marled Grey Cropped Cardigan & Faux-Leather Pleated Skirt",
+    "itemIds": [
+      "KLOTH-079",
+      "KLOTH-088",
+      "KLOTH-101"
+    ],
+    "signature": "KLOTH-079|KLOTH-088|KLOTH-101",
+    "aesthetics": [
+      "Korean Fashion",
+      "Chic",
+      "Minimalist",
+      "Old Money"
+    ],
+    "occasions": [
+      "Brunch",
+      "College",
+      "Dinner date",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Chic Capsule"
+    ],
+    "stylingExplanation": "Soft heather-grey cropped Zara cardigan buttoned neatly over an off-white V-neck tank creates cozy proportion contrast against crisp taupe faux-leather pleats.",
+    "layeringAdvice": "Wear KLOTH-079 fully buttoned as a sweater top or open over KLOTH-101.",
+    "accessoryAdvice": "Pair with unowned chocolate or black ankle boots and silver hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-014",
+    "name": "Sky-Blue Cable Knit & Ivory Pleated Ease",
+    "title": "Sky-Blue Cable Knit & Ivory Pleated Ease",
+    "itemIds": [
+      "KLOTH-068",
+      "KLOTH-005"
+    ],
+    "signature": "KLOTH-005|KLOTH-068",
+    "aesthetics": [
+      "Korean Fashion",
+      "Old Money",
+      "Chic",
+      "Coquette"
+    ],
+    "occasions": [
+      "Brunch",
+      "College",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Chic Capsule"
+    ],
+    "stylingExplanation": "Cropped pastel ice-blue chunky cable knit hits right at the high waist of pleated ivory trousers, creating a breezy, bright soft-luxury palette.",
+    "layeringAdvice": "Layer KLOTH-023 white tee inside so a crisp white crew edge peeks cleanly at the neckline.",
+    "accessoryAdvice": "Add unowned white leather sneakers or tan mules and delicate pearl studs.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-015",
+    "name": "Peter Pan Gingham Collar & Black Skort",
+    "title": "Peter Pan Gingham Collar & Black Skort",
+    "itemIds": [
+      "KLOTH-045",
+      "KLOTH-024"
+    ],
+    "signature": "KLOTH-024|KLOTH-045",
+    "aesthetics": [
+      "Korean Fashion",
+      "Coquette",
+      "Vintage",
+      "Chic"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Coquette & Romantic"
+    ],
+    "stylingExplanation": "Puff sleeves and navy-white gingham Peter Pan collar elevate a dark navy tee into a polished Seoul caf\u00e9 look alongside the asymmetrical black wrap skort.",
+    "layeringAdvice": "Add KLOTH-059 black tie-front bolero or KLOTH-079 grey cardigan in cooler AC spaces.",
+    "accessoryAdvice": "Style with unowned black Mary Janes, white socks, and a quilted shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-016",
+    "name": "Michigan Varsity Collared Sweatshirt & Wide Denim",
+    "title": "Michigan Varsity Collared Sweatshirt & Wide Denim",
+    "itemIds": [
+      "KLOTH-117",
+      "KLOTH-006"
+    ],
+    "signature": "KLOTH-006|KLOTH-117",
+    "aesthetics": [
+      "Korean Fashion",
+      "Streetwear",
+      "Vintage",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn",
+      "Summer"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Oversized forest-green Michigan sweatshirt with its crisp white button collar contrasts fresh medium-wash wide-leg denim for effortless campus preppy-street style.",
+    "layeringAdvice": "Layer KLOTH-105 or KLOTH-001 long-sleeve base under the short sleeves when winter arrives.",
+    "accessoryAdvice": "Complete with unowned retro white/green sneakers and a canvas tote bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-017",
+    "name": "Open-Knit Blue Striped Vest & Wide Ecru Twill",
+    "title": "Open-Knit Blue Striped Vest & Wide Ecru Twill",
+    "itemIds": [
+      "KLOTH-081",
+      "KLOTH-023",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-023|KLOTH-046|KLOTH-081",
+    "aesthetics": [
+      "Korean Fashion",
+      "European Summer",
+      "Casual",
+      "Bohemian"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside",
+      "Beach"
+    ],
+    "collections": [
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Cream and cornflower-blue lacy open-knit vest layered over your white boxy tee brings airy coastal texture to structured ecru pintuck trousers.",
+    "layeringAdvice": "Wear KLOTH-081 solo over a nude cami on hot days or over KLOTH-023 tee for crisp structure.",
+    "accessoryAdvice": "Pair with unowned canvas sneakers or slides and a woven shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-018",
+    "name": "Capri Botanical Shorts & Navy Chevron Top",
+    "title": "Capri Botanical Shorts & Navy Chevron Top",
+    "itemIds": [
+      "KLOTH-076",
+      "KLOTH-073"
+    ],
+    "signature": "KLOTH-073|KLOTH-076",
+    "aesthetics": [
+      "European Summer",
+      "Chic",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside"
+    ],
+    "collections": [
+      "Beach & Resort Edit"
+    ],
+    "stylingExplanation": "Sculpted deep-navy chevron-knit top ties directly into the bold navy botanical hibiscus pattern of the cream shorts for a cohesive resort look.",
+    "layeringAdvice": "Carry KLOTH-004 cream open-knit crochet sweater for sunset sea breezes.",
+    "accessoryAdvice": "Missing footwear/accessories: add tan leather slides, woven raffia tote, and tortoiseshell sunglasses.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-019",
+    "name": "Amalfi Ivory Eyelet Sundress & Denim Layer",
+    "title": "Amalfi Ivory Eyelet Sundress & Denim Layer",
+    "itemIds": [
+      "KLOTH-025",
+      "KLOTH-103"
+    ],
+    "signature": "KLOTH-025|KLOTH-103",
+    "aesthetics": [
+      "European Summer",
+      "Coquette",
+      "Bohemian",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside",
+      "City holiday"
+    ],
+    "collections": [
+      "Beach & Resort Edit"
+    ],
+    "stylingExplanation": "Romantic ivory broderie anglaise tie-front sundress stays sun-ready on its own and transitions effortlessly to breezy evenings with your medium-wash denim trucker jacket.",
+    "layeringAdvice": "Keep KLOTH-103 draped over shoulders for sightseeing walks or sunset ferries.",
+    "accessoryAdvice": "Pair with unowned tan strappy sandals or crisp white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-020",
+    "name": "Mediterranean MANGO Halter Playsuit & Crochet Layer",
+    "title": "Mediterranean MANGO Halter Playsuit & Crochet Layer",
+    "itemIds": [
+      "KLOTH-102",
+      "KLOTH-004"
+    ],
+    "signature": "KLOTH-004|KLOTH-102",
+    "aesthetics": [
+      "European Summer",
+      "Bohemian",
+      "Chic",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Party"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside"
+    ],
+    "collections": [
+      "Beach & Resort Edit"
+    ],
+    "stylingExplanation": "The cream-and-navy medallion MANGO romper is an effortless one-piece holiday anchor, with the cream open-knit crochet sweater ready as a breathable beach-to-dinner layer.",
+    "layeringAdvice": "Swap KLOTH-004 for KLOTH-059 black tie-front bolero for evening drinks.",
+    "accessoryAdvice": "Add unowned espadrilles or flat leather slides and gold hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-021",
+    "name": "Crimson Rose-Toile Sundress & Black Bolero",
+    "title": "Crimson Rose-Toile Sundress & Black Bolero",
+    "itemIds": [
+      "KLOTH-114",
+      "KLOTH-074"
+    ],
+    "signature": "KLOTH-074|KLOTH-114",
+    "aesthetics": [
+      "European Summer",
+      "Coquette",
+      "Chic",
+      "Vintage"
+    ],
+    "occasions": [
+      "Brunch",
+      "Dinner date",
+      "Party",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday",
+      "Beach"
+    ],
+    "collections": [
+      "Coquette & Romantic"
+    ],
+    "stylingExplanation": "Square-neck crimson rose-toile tiered sundress offers editorial Riviera romance on sunny days, refined for dinner dates with the cropped black ribbed bolero.",
+    "layeringAdvice": "Wear KLOTH-114 solo under warm sun; add KLOTH-074 shrug for evening dining.",
+    "accessoryAdvice": "Complete with unowned espadrille wedges or minimalist black strappy sandals.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-022",
+    "name": "Blue Gingham Picnic Dress & White Cardi",
+    "title": "Blue Gingham Picnic Dress & White Cardi",
+    "itemIds": [
+      "KLOTH-008",
+      "KLOTH-019"
+    ],
+    "signature": "KLOTH-008|KLOTH-019",
+    "aesthetics": [
+      "European Summer",
+      "Coquette",
+      "Casual",
+      "Vintage"
+    ],
+    "occasions": [
+      "Casual outing",
+      "Brunch",
+      "College",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "Beach"
+    ],
+    "collections": [
+      "Coquette & Romantic"
+    ],
+    "stylingExplanation": "Light-blue gingham smocked puff-sleeve mini dress shines solo for warm picnics, paired casually with your crisp white Hollister zip hoodie on breezy travel days.",
+    "layeringAdvice": "Replace KLOTH-019 with KLOTH-103 denim jacket for a structured daytime aesthetic.",
+    "accessoryAdvice": "Style with unowned white canvas sneakers and a pearl hair clip.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-023",
+    "name": "Coastal Striped Henley Tank & Linen-Blend Trousers",
+    "title": "Coastal Striped Henley Tank & Linen-Blend Trousers",
+    "itemIds": [
+      "KLOTH-029",
+      "KLOTH-110"
+    ],
+    "signature": "KLOTH-029|KLOTH-110",
+    "aesthetics": [
+      "European Summer",
+      "Casual",
+      "Old Money"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Everyday wear",
+      "College"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside",
+      "City holiday"
+    ],
+    "collections": [
+      "Beach & Resort Edit"
+    ],
+    "stylingExplanation": "Navy-and-white striped button-front henley tank tucked neatly into warm oatmeal pintuck linen-blend trousers captures relaxed coastal polish.",
+    "layeringAdvice": "Top with KLOTH-103 denim jacket or KLOTH-001 cream sweater draped over shoulders.",
+    "accessoryAdvice": "Pair with unowned tan leather slides and tortoiseshell sunglasses.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-024",
+    "name": "French Riviera Fine-Striped Tee & Ivory Trousers",
+    "title": "French Riviera Fine-Striped Tee & Ivory Trousers",
+    "itemIds": [
+      "KLOTH-016",
+      "KLOTH-005"
+    ],
+    "signature": "KLOTH-005|KLOTH-016",
+    "aesthetics": [
+      "Chic",
+      "European Summer",
+      "Minimalist",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "Brunch",
+      "Office",
+      "College",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Chic Capsule",
+      "Versatile Looks"
+    ],
+    "stylingExplanation": "Square-neck charcoal-and-cream fine-striped ribbed tee echoes the effortless Parisian spirit when tucked into flowing ivory pleated trousers.",
+    "layeringAdvice": "Add KLOTH-100 black open blazer for sharp smart-casual transformation.",
+    "accessoryAdvice": "Complete with unowned black ballet flats or minimal white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-025",
+    "name": "Anchor Ringer Maritime Casual",
+    "title": "Anchor Ringer Maritime Casual",
+    "itemIds": [
+      "KLOTH-035",
+      "KLOTH-031"
+    ],
+    "signature": "KLOTH-031|KLOTH-035",
+    "aesthetics": [
+      "Casual",
+      "European Summer",
+      "Vintage"
+    ],
+    "occasions": [
+      "Casual outing",
+      "College",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside"
+    ],
+    "collections": [
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Nautical navy-trimmed anchor ringer tee pairs naturally with frayed-cuff cropped mom jeans for laid-back harbor walks and road trips.",
+    "layeringAdvice": "Throw on KLOTH-033 navy V-neck sweater or KLOTH-103 denim jacket for cooler breezes.",
+    "accessoryAdvice": "Finish with unowned white canvas sneakers and a roomy canvas tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-026",
+    "name": "Turquoise Block-Print Maxi & Denim Jacket",
+    "title": "Turquoise Block-Print Maxi & Denim Jacket",
+    "itemIds": [
+      "KLOTH-083",
+      "KLOTH-103"
+    ],
+    "signature": "KLOTH-083|KLOTH-103",
+    "aesthetics": [
+      "Bohemian",
+      "European Summer",
+      "Indo-Western",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Festival",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside"
+    ],
+    "collections": [
+      "Beach & Resort Edit",
+      "Bohemian Edit"
+    ],
+    "stylingExplanation": "Smocked turquoise floral block-print maxi sundress glows in sunlit resort settings, balanced by the classic slub denim trucker jacket when the sun sets.",
+    "layeringAdvice": "For pure summer heat wear KLOTH-083 solo; bring KLOTH-103 for travel transit.",
+    "accessoryAdvice": "Needs unowned tan leather flat sandals and oxidized silver or gold hoops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-027",
+    "name": "Indigo Block-Print Waistcoat & Embroidered White Kurti Set",
+    "title": "Indigo Block-Print Waistcoat & Embroidered White Kurti Set",
+    "itemIds": [
+      "KLOTH-109",
+      "KLOTH-055",
+      "KLOTH-005"
+    ],
+    "signature": "KLOTH-005|KLOTH-055|KLOTH-109",
+    "aesthetics": [
+      "Indo-Western",
+      "Traditional",
+      "Bohemian",
+      "Chic"
+    ],
+    "occasions": [
+      "Festival",
+      "Office",
+      "Brunch",
+      "College",
+      "Wedding"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Indo-Western & Festive"
+    ],
+    "stylingExplanation": "Layering the indigo floral block-print waistcoat over the white embroidered linen-look kurti and flowy ivory pleated trousers builds an authentic, breathable three-piece Indo-Western ensemble.",
+    "layeringAdvice": "Wear KLOTH-109 + KLOTH-005 without the waistcoat for hot daytime meetings; button KLOTH-055 to dress it up for festive lunches.",
+    "accessoryAdvice": "Pair with unowned embroidered juttis or tan kolhapuri sandals and oxidized silver jhumkas.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-028",
+    "name": "Pink Mughal Floral Kurti & Straight Dark Denim",
+    "title": "Pink Mughal Floral Kurti & Straight Dark Denim",
+    "itemIds": [
+      "KLOTH-087",
+      "KLOTH-020"
+    ],
+    "signature": "KLOTH-020|KLOTH-087",
+    "aesthetics": [
+      "Indo-Western",
+      "Traditional",
+      "Casual",
+      "Bohemian"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Festival",
+      "Brunch",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Indo-Western & Festive",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Flared cotton Mughal floral block-print kurti pairs cleanly with structured dark-indigo straight jeans, balancing feminine pleats with crisp everyday denim.",
+    "layeringAdvice": "Layer KLOTH-058 navy quilted jacket over top for winter festive evenings.",
+    "accessoryAdvice": "Finish with unowned tan kolhapuris or juttis and silver oxidized earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-029",
+    "name": "Artisanal Quilted Jacket & Terracotta Block-Print Blouse",
+    "title": "Artisanal Quilted Jacket & Terracotta Block-Print Blouse",
+    "itemIds": [
+      "KLOTH-043",
+      "KLOTH-058",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-043|KLOTH-046|KLOTH-058",
+    "aesthetics": [
+      "Indo-Western",
+      "Bohemian",
+      "Vintage",
+      "Maximalist"
+    ],
+    "occasions": [
+      "Festival",
+      "Brunch",
+      "Casual outing",
+      "College"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "Mountain",
+      "City holiday"
+    ],
+    "collections": [
+      "Indo-Western & Festive",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Handcrafted-feel terracotta check block-print peasant blouse pairs with crisp ecru pintuck trousers and your reversible navy brushstroke quilted jacket for textural richness.",
+    "layeringAdvice": "Wear KLOTH-043 + KLOTH-046 alone in spring/summer; add KLOTH-058 quilted jacket in cool evenings.",
+    "accessoryAdvice": "Pair with unowned leather mules or juttis and silver bangles.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-030",
+    "name": "Indigo Waistcoat over Crisp Tee & Trouser Jeans",
+    "title": "Indigo Waistcoat over Crisp Tee & Trouser Jeans",
+    "itemIds": [
+      "KLOTH-023",
+      "KLOTH-055",
+      "KLOTH-064"
+    ],
+    "signature": "KLOTH-023|KLOTH-055|KLOTH-064",
+    "aesthetics": [
+      "Indo-Western",
+      "Chic",
+      "Casual",
+      "Bohemian"
+    ],
+    "occasions": [
+      "College",
+      "Office",
+      "Casual outing",
+      "Brunch"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Indo-Western & Festive",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Transforms a basic boxy white Zara tee and dark-indigo trouser jeans into a thoughtful fusion outfit using the tailored indigo floral block-print waistcoat.",
+    "layeringAdvice": "Swap KLOTH-023 for KLOTH-075 cream mock-neck tank for a sleeker sleeveless collar silhouette.",
+    "accessoryAdvice": "Complete with unowned white sneakers or tan leather loafers and small silver hoops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-031",
+    "name": "Indigo Block-Print Midi & Royal Lace Festive Overlay",
+    "title": "Indigo Block-Print Midi & Royal Lace Festive Overlay",
+    "itemIds": [
+      "KLOTH-091",
+      "KLOTH-086"
+    ],
+    "signature": "KLOTH-086|KLOTH-091",
+    "aesthetics": [
+      "Indo-Western",
+      "Traditional",
+      "Bohemian",
+      "Chic"
+    ],
+    "occasions": [
+      "Festival",
+      "Wedding",
+      "Dinner date",
+      "Brunch"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Indo-Western & Festive"
+    ],
+    "stylingExplanation": "Deep navy floral block-print tiered midi sundress gains evening coverage and celebration shimmer when topped with the royal-blue scalloped floral lace bolero.",
+    "layeringAdvice": "Wear KLOTH-091 solo for warm daytime festivities or layer KLOTH-058 quilted jacket for winter pujas.",
+    "accessoryAdvice": "Add unowned silver/nude embellished block heels and statement chandbali earrings. Note: formal bridal/heavy ethnic sarees/lehengas are not owned.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-032",
+    "name": "Watercolor Floral Tunic & Black Wide Tailoring",
+    "title": "Watercolor Floral Tunic & Black Wide Tailoring",
+    "itemIds": [
+      "KLOTH-041",
+      "KLOTH-089"
+    ],
+    "signature": "KLOTH-041|KLOTH-089",
+    "aesthetics": [
+      "Indo-Western",
+      "Chic",
+      "Formal"
+    ],
+    "occasions": [
+      "Office",
+      "Business meeting",
+      "Brunch",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Workwear",
+      "Indo-Western & Festive"
+    ],
+    "stylingExplanation": "Flowy sky-blue and navy watercolor floral high-low tunic blouse pairs effortlessly with structured black wide-leg trousers for polished warm-weather workdays.",
+    "layeringAdvice": "Layer KLOTH-100 open black shawl blazer over the tunic without obscuring the front floral print.",
+    "accessoryAdvice": "Needs unowned black pointed flats or block heels and silver studs.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-033",
+    "name": "Pointelle Rosebud Cami, Tie-Front Bolero & Wrap Skort",
+    "title": "Pointelle Rosebud Cami, Tie-Front Bolero & Wrap Skort",
+    "itemIds": [
+      "KLOTH-072",
+      "KLOTH-059",
+      "KLOTH-024"
+    ],
+    "signature": "KLOTH-024|KLOTH-059|KLOTH-072",
+    "aesthetics": [
+      "Coquette",
+      "Korean Fashion",
+      "Y2K",
+      "Chic"
+    ],
+    "occasions": [
+      "Dinner date",
+      "Brunch",
+      "Party",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Coquette & Romantic"
+    ],
+    "stylingExplanation": "Delicate pointelle rosebud satin-bow camisole layered beneath the black balletcore tie-front 3/4-sleeve bolero and structured black wrap skort nails soft Coquette contrast.",
+    "layeringAdvice": "Leave KLOTH-059 ties knotted loosely so the rosebud camisole neckline and bow shine through.",
+    "accessoryAdvice": "Pair with unowned ballet flats or Mary Janes and a pearl necklace.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-034",
+    "name": "Milkmaid Cream Puff Blouse & Wide-Leg Denim",
+    "title": "Milkmaid Cream Puff Blouse & Wide-Leg Denim",
+    "itemIds": [
+      "KLOTH-014",
+      "KLOTH-006"
+    ],
+    "signature": "KLOTH-006|KLOTH-014",
+    "aesthetics": [
+      "Coquette",
+      "European Summer",
+      "Bohemian",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Dinner date",
+      "College"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday",
+      "Beach"
+    ],
+    "collections": [
+      "Coquette & Romantic",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Smocked puff-sleeve milkmaid crop blouse highlights the high waist of relaxed medium-wash wide-leg jeans for sweet, balanced proportions.",
+    "layeringAdvice": "Add KLOTH-084 brown corduroy jacket on breezy spring evenings.",
+    "accessoryAdvice": "Finish with unowned white sneakers or strappy tan sandals and a mini shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-035",
+    "name": "Heart-Jacquard Knit Vest & Cuffed Mom Jeans",
+    "title": "Heart-Jacquard Knit Vest & Cuffed Mom Jeans",
+    "itemIds": [
+      "KLOTH-012",
+      "KLOTH-031"
+    ],
+    "signature": "KLOTH-012|KLOTH-031",
+    "aesthetics": [
+      "Coquette",
+      "Y2K",
+      "Korean Fashion",
+      "Maximalist"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "College",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Coquette & Romantic",
+      "Statement Outfits"
+    ],
+    "stylingExplanation": "Blush-pink and red heart-button jacquard knit vest keeps center stage when grounded by relaxed frayed-cuff medium-blue mom jeans.",
+    "layeringAdvice": "Layer KLOTH-023 crisp white crew tee underneath if you prefer extra arm/shoulder coverage.",
+    "accessoryAdvice": "Complete with unowned white sneakers or red/black Mary Janes.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-036",
+    "name": "Lace-Trim Grey Tank & Taupe Pleated Mini",
+    "title": "Lace-Trim Grey Tank & Taupe Pleated Mini",
+    "itemIds": [
+      "KLOTH-011",
+      "KLOTH-088",
+      "KLOTH-079"
+    ],
+    "signature": "KLOTH-011|KLOTH-079|KLOTH-088",
+    "aesthetics": [
+      "Coquette",
+      "Y2K",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Coquette & Romantic"
+    ],
+    "stylingExplanation": "White scalloped floral lace trim on the grey ribbed tank plays gently against warm taupe faux-leather pleats, tied together with the matching heather grey Zara cardigan.",
+    "layeringAdvice": "Wear KLOTH-079 unbuttoned to show the lace V-neckline.",
+    "accessoryAdvice": "Add unowned ballet flats or ankle boots and a dainty silver pendant.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-037",
+    "name": "Sage Ribbon-Tie Smocked Cami & Ivory Trousers",
+    "title": "Sage Ribbon-Tie Smocked Cami & Ivory Trousers",
+    "itemIds": [
+      "KLOTH-092",
+      "KLOTH-005"
+    ],
+    "signature": "KLOTH-005|KLOTH-092",
+    "aesthetics": [
+      "Coquette",
+      "European Summer",
+      "Bohemian",
+      "Chic"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "Beach",
+      "City holiday"
+    ],
+    "collections": [
+      "Coquette & Romantic",
+      "Beach & Resort Edit"
+    ],
+    "stylingExplanation": "Sage-green smocked camisole with trailing ribbon shoulder ties softens the flowy ivory pleated wide-leg trousers into a dreamy garden-party silhouette.",
+    "layeringAdvice": "Drape KLOTH-004 cream open-knit crochet sweater over shoulders after sunset.",
+    "accessoryAdvice": "Style with unowned tan flat sandals and a straw/woven bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-038",
+    "name": "Botanical Smocked Ruffle Cami & Frayed Mom Jeans",
+    "title": "Botanical Smocked Ruffle Cami & Frayed Mom Jeans",
+    "itemIds": [
+      "KLOTH-071",
+      "KLOTH-031",
+      "KLOTH-103"
+    ],
+    "signature": "KLOTH-031|KLOTH-071|KLOTH-103",
+    "aesthetics": [
+      "Coquette",
+      "European Summer",
+      "Casual",
+      "Bohemian"
+    ],
+    "occasions": [
+      "Casual outing",
+      "College",
+      "Brunch"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "Beach"
+    ],
+    "collections": [
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Porcelain slate-blue botanical smocked cami picks up the medium-wash blue of cuffed mom jeans, with your slub denim jacket ready for cool transitions.",
+    "layeringAdvice": "Wear solo on sunny days; layer KLOTH-103 open.",
+    "accessoryAdvice": "Pair with unowned white canvas sneakers and silver hoops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-039",
+    "name": "White Bell-Sleeve Poplin Blouse & Dark Trouser Jeans",
+    "title": "White Bell-Sleeve Poplin Blouse & Dark Trouser Jeans",
+    "itemIds": [
+      "KLOTH-077",
+      "KLOTH-064"
+    ],
+    "signature": "KLOTH-064|KLOTH-077",
+    "aesthetics": [
+      "Chic",
+      "European Summer",
+      "Coquette",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "Brunch",
+      "Dinner date",
+      "Office",
+      "Party"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Chic Capsule",
+      "Statement Outfits"
+    ],
+    "stylingExplanation": "Dramatic triple-tiered bishop sleeves and smocked peplum waist on the crisp white poplin blouse pair cleanly with sleek dark-indigo wide-leg trouser jeans.",
+    "layeringAdvice": "Let the statement sleeves shine\u2014pair without heavy outerwear, or drape KLOTH-100 blazer on shoulders.",
+    "accessoryAdvice": "Complete with unowned pointed heels or loafers and gold hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-040",
+    "name": "Renaissance Ivory Lace-Up Peasant Blouse & Corduroy Jacket",
+    "title": "Renaissance Ivory Lace-Up Peasant Blouse & Corduroy Jacket",
+    "itemIds": [
+      "KLOTH-107",
+      "KLOTH-020",
+      "KLOTH-084"
+    ],
+    "signature": "KLOTH-020|KLOTH-084|KLOTH-107",
+    "aesthetics": [
+      "Bohemian",
+      "Vintage",
+      "Coquette",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "College",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside"
+    ],
+    "collections": [
+      "Bohemian Edit",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Crinkled ivory lace-up corset peasant blouse paired with clean straight indigo denim and layered under the espresso corduroy cropped jacket creates rich 70s romantic texture.",
+    "layeringAdvice": "Remove KLOTH-084 indoors so the dramatic tiered bell sleeves stand out.",
+    "accessoryAdvice": "Pair with unowned brown suede ankle boots and layered gold chains.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-041",
+    "name": "Coral Boho Tassel Blouse & Ecru Pintuck Trousers",
+    "title": "Coral Boho Tassel Blouse & Ecru Pintuck Trousers",
+    "itemIds": [
+      "KLOTH-032",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-032|KLOTH-046",
+    "aesthetics": [
+      "Bohemian",
+      "European Summer",
+      "Indo-Western",
+      "Casual"
+    ],
+    "occasions": [
+      "Brunch",
+      "Casual outing",
+      "College",
+      "Festival"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "Beach",
+      "City holiday"
+    ],
+    "collections": [
+      "Bohemian Edit"
+    ],
+    "stylingExplanation": "Flowy coral-pink floral tassel-tie peasant blouse shines against clean ecru pintuck twill trousers, toning down the bold floral border with structured neutrals.",
+    "layeringAdvice": "Leave front tassel strings relaxed and French-tuck just the front hem.",
+    "accessoryAdvice": "Finish with unowned tan sandals and gold bangle bracelets.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-042",
+    "name": "Terracotta Chevron Crochet Bralette & Linen Trousers",
+    "title": "Terracotta Chevron Crochet Bralette & Linen Trousers",
+    "itemIds": [
+      "KLOTH-013",
+      "KLOTH-110",
+      "KLOTH-004"
+    ],
+    "signature": "KLOTH-004|KLOTH-013|KLOTH-110",
+    "aesthetics": [
+      "Bohemian",
+      "European Summer"
+    ],
+    "occasions": [
+      "Casual outing",
+      "Festival",
+      "Brunch",
+      "Party"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "Countryside"
+    ],
+    "collections": [
+      "Bohemian Edit",
+      "Beach & Resort Edit"
+    ],
+    "stylingExplanation": "Warm burnt-terracotta and cream crochet bralette harmonizes effortlessly with warm oatmeal linen-blend trousers; layer the cream open-knit crochet sweater on breezy nights.",
+    "layeringAdvice": "Wear KLOTH-004 loosely over KLOTH-013 so the striped bralette shows softly underneath.",
+    "accessoryAdvice": "Needs unowned brown leather slides and a woven beach tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-043",
+    "name": "Botanical Etching Wrap Mini Dress & Faux-Suede Drape",
+    "title": "Botanical Etching Wrap Mini Dress & Faux-Suede Drape",
+    "itemIds": [
+      "KLOTH-095",
+      "KLOTH-056"
+    ],
+    "signature": "KLOTH-056|KLOTH-095",
+    "aesthetics": [
+      "Bohemian",
+      "Vintage",
+      "Chic",
+      "European Summer"
+    ],
+    "occasions": [
+      "Dinner date",
+      "Brunch",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday"
+    ],
+    "collections": [
+      "Chic Capsule"
+    ],
+    "stylingExplanation": "Monochrome botanical-etching wrap mini dress gains soft autumn warmth when topped with the mocha faux-suede waterfall drape jacket.",
+    "layeringAdvice": "Tie KLOTH-095's thin side waist strings cleanly before adding the open waterfall jacket.",
+    "accessoryAdvice": "Complete with unowned taupe or black ankle boots and dainty silver jewelry.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-044",
+    "name": "Sheer Mesh Ruched Bodysuit & Zara Faux-Leather Pants",
+    "title": "Sheer Mesh Ruched Bodysuit & Zara Faux-Leather Pants",
+    "itemIds": [
+      "KLOTH-097",
+      "KLOTH-099"
+    ],
+    "signature": "KLOTH-097|KLOTH-099",
+    "aesthetics": [
+      "Chic",
+      "Maximalist",
+      "Y2K",
+      "Formal"
+    ],
+    "occasions": [
+      "Party",
+      "Dinner date",
+      "Formal event"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Party & Evening",
+      "Statement Outfits"
+    ],
+    "stylingExplanation": "Diagonal ruched sheer-mesh bodysuit tucked seamlessly into sleek Zara faux-leather straight-leg trousers balances tactile mesh drama with matte-sheen leather polish.",
+    "layeringAdvice": "Drape KLOTH-100 open black blazer on arrival for crisp evening contrast.",
+    "accessoryAdvice": "Needs unowned pointed black heeled boots or strappy heels and statement silver earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-045",
+    "name": "Distressed Charcoal Moto Jacket, Bandeau & Cargo Street",
+    "title": "Distressed Charcoal Moto Jacket, Bandeau & Cargo Street",
+    "itemIds": [
+      "KLOTH-062",
+      "KLOTH-037",
+      "KLOTH-098"
+    ],
+    "signature": "KLOTH-037|KLOTH-062|KLOTH-098",
+    "aesthetics": [
+      "Streetwear",
+      "Y2K",
+      "Maximalist"
+    ],
+    "occasions": [
+      "Party",
+      "Casual outing",
+      "College"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Statement Outfits"
+    ],
+    "stylingExplanation": "Black ribbed bandeau crop top highlights the waist of utilitarian olive multi-pocket cargos, topped with the distressed charcoal asymmetric moto jacket for pure edge.",
+    "layeringAdvice": "Zip KLOTH-098 halfway or wear open so the fitted black bandeau balances the wide cargo volume.",
+    "accessoryAdvice": "Pair with unowned chunky black sneakers or combat boots and silver layered chains.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-046",
+    "name": "Olive Corset Bustier & Off-White Zara Cargo Trousers",
+    "title": "Olive Corset Bustier & Off-White Zara Cargo Trousers",
+    "itemIds": [
+      "KLOTH-065",
+      "KLOTH-085",
+      "KLOTH-098"
+    ],
+    "signature": "KLOTH-065|KLOTH-085|KLOTH-098",
+    "aesthetics": [
+      "Y2K",
+      "Streetwear",
+      "Chic",
+      "Maximalist"
+    ],
+    "occasions": [
+      "Party",
+      "Dinner date",
+      "Brunch",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Party & Evening"
+    ],
+    "stylingExplanation": "Architectural olive tortoiseshell-button corset bustier pairs crisply with off-white Zara cargo trousers, toughened up after dark with the charcoal faux-leather moto jacket.",
+    "layeringAdvice": "Skip KLOTH-098 during daytime brunches or layer KLOTH-023 white tee under the strapless corset.",
+    "accessoryAdvice": "Finish with unowned pointed heels or crisp white sneakers and gold hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-047",
+    "name": "Cobalt Peony Mesh Scarf Top & Carpenter Jeans",
+    "title": "Cobalt Peony Mesh Scarf Top & Carpenter Jeans",
+    "itemIds": [
+      "KLOTH-082",
+      "KLOTH-010"
+    ],
+    "signature": "KLOTH-010|KLOTH-082",
+    "aesthetics": [
+      "Y2K",
+      "Maximalist",
+      "European Summer"
+    ],
+    "occasions": [
+      "Party",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Beach"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Party & Evening"
+    ],
+    "stylingExplanation": "Sheer cobalt-and-white watercolor peony tie-front handkerchief top hits peak Y2K contrast against dark-indigo baggy vintage carpenter jeans.",
+    "layeringAdvice": "Add KLOTH-103 denim trucker jacket or KLOTH-074 black bolero shrug for chilly nights.",
+    "accessoryAdvice": "Style with unowned white strappy heels or chunky retro trainers and a mini baguette bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-048",
+    "name": "Crimson Ditsy Floral Smocked Tube & Wide Denim",
+    "title": "Crimson Ditsy Floral Smocked Tube & Wide Denim",
+    "itemIds": [
+      "KLOTH-042",
+      "KLOTH-006",
+      "KLOTH-103"
+    ],
+    "signature": "KLOTH-006|KLOTH-042|KLOTH-103",
+    "aesthetics": [
+      "Y2K",
+      "Coquette",
+      "Casual",
+      "European Summer"
+    ],
+    "occasions": [
+      "Party",
+      "Brunch",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear"
+    ],
+    "stylingExplanation": "Cherry-red ditsy floral peplum tube top brings joyful summer energy to relaxed wide-leg denim, with your classic medium-wash denim jacket on standby.",
+    "layeringAdvice": "Go strapless in sunlight; button KLOTH-103 halfway at dusk.",
+    "accessoryAdvice": "Pair with unowned white sneakers or strappy red/white sandals.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-049",
+    "name": "Poppy-Red Sleek Bodysuit & Wide Black Suiting",
+    "title": "Poppy-Red Sleek Bodysuit & Wide Black Suiting",
+    "itemIds": [
+      "KLOTH-017",
+      "KLOTH-089",
+      "KLOTH-100"
+    ],
+    "signature": "KLOTH-017|KLOTH-089|KLOTH-100",
+    "aesthetics": [
+      "Chic",
+      "Maximalist",
+      "Minimalist"
+    ],
+    "occasions": [
+      "Dinner date",
+      "Party",
+      "Formal event"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Party & Evening",
+      "Chic Capsule"
+    ],
+    "stylingExplanation": "Bold cherry-red plunging V-neck bodysuit creates an editorial color pop against sleek jet-black wide-leg pleated trousers and the open black shawl blazer.",
+    "layeringAdvice": "Wear KLOTH-100 draped or open so the clean red V-neckline anchors the look.",
+    "accessoryAdvice": "Finish with unowned black strappy heeled sandals and gold statement hoops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-050",
+    "name": "Lavender Crochet Bralette & White Cargos",
+    "title": "Lavender Crochet Bralette & White Cargos",
+    "itemIds": [
+      "KLOTH-104",
+      "KLOTH-085"
+    ],
+    "signature": "KLOTH-085|KLOTH-104",
+    "aesthetics": [
+      "Y2K",
+      "Bohemian",
+      "Maximalist",
+      "Streetwear"
+    ],
+    "occasions": [
+      "Festival",
+      "Party",
+      "Casual outing",
+      "Brunch"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Beach",
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Bohemian Edit"
+    ],
+    "stylingExplanation": "Pastel lavender-and-ivory chevron crochet bralette looks clean and vibrant against crisp off-white Zara cargo trousers for concert or festival days.",
+    "layeringAdvice": "Throw KLOTH-019 white Hollister zip hoodie open over top as temperatures cool.",
+    "accessoryAdvice": "Complete with unowned white platform sneakers and beaded festival bracelets.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-051",
+    "name": "Fairy-Grunge Butterfly Long-Sleeve & Carpenter Denim",
+    "title": "Fairy-Grunge Butterfly Long-Sleeve & Carpenter Denim",
+    "itemIds": [
+      "KLOTH-105",
+      "KLOTH-010"
+    ],
+    "signature": "KLOTH-010|KLOTH-105",
+    "aesthetics": [
+      "Y2K",
+      "Streetwear",
+      "Vintage"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Party"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear"
+    ],
+    "stylingExplanation": "Contrast black merrow-stitch 'Something Wonderful' butterfly tee pairs straight into Y2K baggy dark-indigo carpenter jeans.",
+    "layeringAdvice": "Add KLOTH-098 distressed charcoal moto jacket to amplify the 2000s grunge feel.",
+    "accessoryAdvice": "Needs unowned chunky black skate sneakers or combat boots and silver rings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-052",
+    "name": "SOUL REBEL Corset Zip Hoodie & Flared Stretch Pants",
+    "title": "SOUL REBEL Corset Zip Hoodie & Flared Stretch Pants",
+    "itemIds": [
+      "KLOTH-116",
+      "KLOTH-036"
+    ],
+    "signature": "KLOTH-036|KLOTH-116",
+    "aesthetics": [
+      "Y2K",
+      "Streetwear",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Cropped curved-hem grey corset hoodie with its silver star zipper pull pairs naturally with sleek high-rise black flared stretch trousers.",
+    "layeringAdvice": "Layer KLOTH-015 black-trim racerback tank underneath so you can unzip slightly.",
+    "accessoryAdvice": "Finish with unowned chunky grey/black trainers and a mini black nylon shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-053",
+    "name": "Space-Dye Drawstring Crop & Faux-Leather Pants",
+    "title": "Space-Dye Drawstring Crop & Faux-Leather Pants",
+    "itemIds": [
+      "KLOTH-090",
+      "KLOTH-099"
+    ],
+    "signature": "KLOTH-090|KLOTH-099",
+    "aesthetics": [
+      "Y2K",
+      "Streetwear",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "Party",
+      "Casual outing",
+      "College",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Party & Evening"
+    ],
+    "stylingExplanation": "Charcoal-and-white space-dye ruched drawstring top meets matte-sheen black faux-leather straight trousers for effortless dark-toned night-out minimalism.",
+    "layeringAdvice": "Top with KLOTH-098 charcoal moto jacket for cold winter nights out.",
+    "accessoryAdvice": "Add unowned pointed black ankle boots and silver hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-054",
+    "name": "BONKERS Green Graffiti Crop & Olive Cargo Street",
+    "title": "BONKERS Green Graffiti Crop & Olive Cargo Street",
+    "itemIds": [
+      "KLOTH-106",
+      "KLOTH-037"
+    ],
+    "signature": "KLOTH-037|KLOTH-106",
+    "aesthetics": [
+      "Streetwear",
+      "Y2K",
+      "Maximalist",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear"
+    ],
+    "stylingExplanation": "Forest-green dripping 'BONKERS' chest graphic echoes the earthy olive utility cargos while keeping the white raglan base super crisp.",
+    "layeringAdvice": "Layer KLOTH-007 charcoal black zip hoodie open over it on cool nights.",
+    "accessoryAdvice": "Pair with unowned chunky white skate sneakers and a crossbody utility bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-055",
+    "name": "Olive Collared Halter & Black Faux-Leather Trousers",
+    "title": "Olive Collared Halter & Black Faux-Leather Trousers",
+    "itemIds": [
+      "KLOTH-115",
+      "KLOTH-099"
+    ],
+    "signature": "KLOTH-099|KLOTH-115",
+    "aesthetics": [
+      "Y2K",
+      "Chic",
+      "Streetwear"
+    ],
+    "occasions": [
+      "Party",
+      "Dinner date",
+      "Brunch"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Party & Evening"
+    ],
+    "stylingExplanation": "Ribbed olive collared button halter shows off shoulder structure while contrasting cleanly with straight-leg black Zara faux-leather pants.",
+    "layeringAdvice": "Drape KLOTH-056 taupe suede jacket or KLOTH-100 open black blazer for cool evenings.",
+    "accessoryAdvice": "Style with unowned heeled black mules and gold hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-056",
+    "name": "Varsity Dolphins Vest Layered over White Tee & Jeans",
+    "title": "Varsity Dolphins Vest Layered over White Tee & Jeans",
+    "itemIds": [
+      "KLOTH-023",
+      "KLOTH-003",
+      "KLOTH-057"
+    ],
+    "signature": "KLOTH-003|KLOTH-023|KLOTH-057",
+    "aesthetics": [
+      "Vintage",
+      "Streetwear",
+      "Casual",
+      "Maximalist"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Layered Outfits",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Crisp white Zara boxy tee grounds the bold burgundy-and-gold 'M Dolphins' varsity snap vest, paired effortlessly with classic medium-blue straight-leg jeans.",
+    "layeringAdvice": "Unsnap top buttons or wear open over KLOTH-023.",
+    "accessoryAdvice": "Complete with unowned retro white/burgundy sneakers and a backpack.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-057",
+    "name": "Cricket Cable-Knit 'W' V-Neck & Wide Ecru Twill",
+    "title": "Cricket Cable-Knit 'W' V-Neck & Wide Ecru Twill",
+    "itemIds": [
+      "KLOTH-039",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-039|KLOTH-046",
+    "aesthetics": [
+      "Old Money",
+      "Vintage",
+      "Korean Fashion",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Old Money Capsule",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Classic varsity cream-and-navy cable-knit V-neck sweater creates an authentic Ivy-prep palette over wide-leg ecru cotton-twill trousers.",
+    "layeringAdvice": "Slip KLOTH-023 white crew tee beneath so a clean white collar band peeks at the V-neck.",
+    "accessoryAdvice": "Add unowned brown loafers or white tennis shoes and a canvas tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-058",
+    "name": "Rugby-Striped Bershka Polo Knit & Dark Straight Denim",
+    "title": "Rugby-Striped Bershka Polo Knit & Dark Straight Denim",
+    "itemIds": [
+      "KLOTH-108",
+      "KLOTH-020"
+    ],
+    "signature": "KLOTH-020|KLOTH-108",
+    "aesthetics": [
+      "Old Money",
+      "Chic",
+      "Korean Fashion",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Dinner date"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Versatile Looks",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Fitted cropped navy-and-ivory Bershka ribbed polo sweater meets clean high-rise dark indigo straight jeans for flattering legs-for-days preppy ease.",
+    "layeringAdvice": "Wear solo or layer under KLOTH-100 black open blazer.",
+    "accessoryAdvice": "Finish with unowned tan leather loafers or crisp white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-059",
+    "name": "Dragon Crest Charcoal Tee & Dark Indigo Jeans",
+    "title": "Dragon Crest Charcoal Tee & Dark Indigo Jeans",
+    "itemIds": [
+      "KLOTH-111",
+      "KLOTH-020",
+      "KLOTH-098"
+    ],
+    "signature": "KLOTH-020|KLOTH-098|KLOTH-111",
+    "aesthetics": [
+      "Streetwear",
+      "Vintage",
+      "Y2K",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Y2K & Streetwear",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Washed charcoal 'St. George Manchester' dragon boxy tee anchors sleek dark-indigo straight jeans, elevated instantly with the distressed charcoal moto jacket.",
+    "layeringAdvice": "Wear tee + jeans solo in warm weather; add KLOTH-098 at dusk.",
+    "accessoryAdvice": "Needs unowned black ankle boots or retro grey sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-060",
+    "name": "Champs League Black Polo & White Cargos",
+    "title": "Champs League Black Polo & White Cargos",
+    "itemIds": [
+      "KLOTH-026",
+      "KLOTH-085"
+    ],
+    "signature": "KLOTH-026|KLOTH-085",
+    "aesthetics": [
+      "Streetwear",
+      "Y2K",
+      "Casual",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Fitted cropped black Champs League knit polo provides sharp upper contrast above relaxed off-white Zara cargo trousers.",
+    "layeringAdvice": "Add KLOTH-007 charcoal zip hoodie or KLOTH-022 grey Hollister hoodie when cool.",
+    "accessoryAdvice": "Pair with unowned chunky black-and-white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-061",
+    "name": "Arnold Palmer Star Polo & Beige Tailored Trousers",
+    "title": "Arnold Palmer Star Polo & Beige Tailored Trousers",
+    "itemIds": [
+      "KLOTH-049",
+      "KLOTH-063"
+    ],
+    "signature": "KLOTH-049|KLOTH-063",
+    "aesthetics": [
+      "Old Money",
+      "Vintage",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Sports",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday"
+    ],
+    "collections": [
+      "Old Money Capsule"
+    ],
+    "stylingExplanation": "Heritage navy Arnold Palmer mini-star pique polo tucked cleanly into warm beige creased dress trousers creates an effortless country-club golf casual look.",
+    "layeringAdvice": "Layer KLOTH-001 cream crew sweater over shoulders for classic country-club preppiness.",
+    "accessoryAdvice": "Pair with unowned brown loafers or clean white court sneakers and a leather belt.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-062",
+    "name": "Smiley Varsity Crewneck & Slim-Straight Denim",
+    "title": "Smiley Varsity Crewneck & Slim-Straight Denim",
+    "itemIds": [
+      "KLOTH-067",
+      "KLOTH-021"
+    ],
+    "signature": "KLOTH-021|KLOTH-067",
+    "aesthetics": [
+      "Streetwear",
+      "Casual",
+      "Y2K",
+      "Vintage"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Winter",
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Mountain"
+    ],
+    "collections": [
+      "Everyday & College",
+      "Travel & Airport"
+    ],
+    "stylingExplanation": "Playful cream-and-navy 'SMILEY Originals' varsity sweatshirt pairs comfortably with slim-straight faded blue jeans for easy campus and weekend wear.",
+    "layeringAdvice": "Layer KLOTH-023 white tee inside to peek cleanly at the ribbed crewneck.",
+    "accessoryAdvice": "Complete with unowned white retro sneakers and a canvas backpack.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-063",
+    "name": "Colorblock Navy-Slate Polo Knit & Ecru Twill",
+    "title": "Colorblock Navy-Slate Polo Knit & Ecru Twill",
+    "itemIds": [
+      "KLOTH-018",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-018|KLOTH-046",
+    "aesthetics": [
+      "Old Money",
+      "Vintage",
+      "Streetwear",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Colorblock navy, slate-blue, and cream open-V knit sweater echoes the light ecru tone of structured pintuck wide-leg trousers for cohesive color harmony.",
+    "layeringAdvice": "Wear KLOTH-101 off-white tank under the open V-placket.",
+    "accessoryAdvice": "Needs unowned retro gum-sole sneakers or tan loafers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-064",
+    "name": "Mountain Plush Faux-Fur Trim Hoodie & Dark Straight Jeans",
+    "title": "Mountain Plush Faux-Fur Trim Hoodie & Dark Straight Jeans",
+    "itemIds": [
+      "KLOTH-080",
+      "KLOTH-093",
+      "KLOTH-020"
+    ],
+    "signature": "KLOTH-020|KLOTH-080|KLOTH-093",
+    "aesthetics": [
+      "Casual",
+      "Y2K",
+      "Coquette"
+    ],
+    "occasions": [
+      "Casual outing",
+      "College",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Winter",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "Mountain"
+    ],
+    "collections": [
+      "Winter Warmth",
+      "Mountain Edit"
+    ],
+    "stylingExplanation": "Your warmest outer piece\u2014the silver-grey plush faux-fur hooded jacket with cable-knit sleeves\u2014layers seamlessly over a fitted black square-neck tank and dark straight jeans.",
+    "layeringAdvice": "In freezing mountain cold, swap KLOTH-080 tank for KLOTH-070 black crewneck knit or KLOTH-054 mock-neck underneath.",
+    "accessoryAdvice": "Missing winter boots/coat: add insulated winter boots, knit beanie, and a heavy windproof overcoat if temperatures drop below 5\u00b0C.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-065",
+    "name": "Terracotta Chevron Knit & Espresso Corduroy Layer",
+    "title": "Terracotta Chevron Knit & Espresso Corduroy Layer",
+    "itemIds": [
+      "KLOTH-061",
+      "KLOTH-057",
+      "KLOTH-084"
+    ],
+    "signature": "KLOTH-057|KLOTH-061|KLOTH-084",
+    "aesthetics": [
+      "Vintage",
+      "Bohemian",
+      "Casual"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Brunch"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "Mountain"
+    ],
+    "collections": [
+      "Autumn Earthy",
+      "Mountain Edit"
+    ],
+    "stylingExplanation": "Rich terracotta rust, slate, and cream chevron-textured sweater warms up classic straight blue denim, framed cleanly by the espresso corduroy cropped jacket.",
+    "layeringAdvice": "Wear KLOTH-061 + KLOTH-057 indoors; add KLOTH-084 outdoors.",
+    "accessoryAdvice": "Finish with unowned brown Chelsea boots and a tan leather crossbody.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-066",
+    "name": "Chocolate & Cream Striped Ribbed Knit & Oatmeal Trousers",
+    "title": "Chocolate & Cream Striped Ribbed Knit & Oatmeal Trousers",
+    "itemIds": [
+      "KLOTH-009",
+      "KLOTH-110"
+    ],
+    "signature": "KLOTH-009|KLOTH-110",
+    "aesthetics": [
+      "Minimalist",
+      "Korean Fashion",
+      "Casual",
+      "Vintage"
+    ],
+    "occasions": [
+      "College",
+      "Brunch",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday",
+      "Mountain"
+    ],
+    "collections": [
+      "Autumn Earthy",
+      "Minimalist Capsule"
+    ],
+    "stylingExplanation": "Bold chocolate-brown and cream horizontal ribbed stripes harmonize effortlessly with warm oatmeal linen-blend wide trousers for effortless cozy proportion.",
+    "layeringAdvice": "Layer KLOTH-101 or KLOTH-075 tank underneath for warmth; top with KLOTH-084 espresso corduroy jacket outside.",
+    "accessoryAdvice": "Pair with unowned brown leather loafers or suede ankle boots.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-067",
+    "name": "Plush Cream Chenille Mock-Neck & Black Pleated Suiting",
+    "title": "Plush Cream Chenille Mock-Neck & Black Pleated Suiting",
+    "itemIds": [
+      "KLOTH-066",
+      "KLOTH-089"
+    ],
+    "signature": "KLOTH-066|KLOTH-089",
+    "aesthetics": [
+      "Quiet Luxury",
+      "Minimalist",
+      "Chic",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "Office",
+      "Brunch",
+      "Dinner date",
+      "College",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Winter",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Mountain"
+    ],
+    "collections": [
+      "Winter Warmth",
+      "Minimalist Capsule"
+    ],
+    "stylingExplanation": "Plush cream chenille-ribbed mock-neck sweater with its curved split hem drapes effortlessly over sleek jet-black wide-leg pleated trousers.",
+    "layeringAdvice": "Tuck only the front center slightly or leave the split hem untucked; add KLOTH-100 blazer or a missing winter wool coat outdoors.",
+    "accessoryAdvice": "Style with unowned black leather ankle boots and gold hoop earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-068",
+    "name": "Magenta Armani Exchange Sweatshirt & Charcoal Flared Pants",
+    "title": "Magenta Armani Exchange Sweatshirt & Charcoal Flared Pants",
+    "itemIds": [
+      "KLOTH-052",
+      "KLOTH-051"
+    ],
+    "signature": "KLOTH-051|KLOTH-052",
+    "aesthetics": [
+      "Chic",
+      "Streetwear",
+      "Maximalist",
+      "Casual"
+    ],
+    "occasions": [
+      "Casual outing",
+      "College",
+      "Brunch",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Winter",
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Statement Outfits"
+    ],
+    "stylingExplanation": "Vibrant raspberry-magenta Armani Exchange crewneck wakes up winter neutrals immediately when paired against tailored charcoal pintuck flared trousers.",
+    "layeringAdvice": "Layer KLOTH-023 crisp white crew tee underneath so a thin white collar peeks cleanly.",
+    "accessoryAdvice": "Pair with unowned crisp white sneakers and sleek silver earrings.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-069",
+    "name": "Oatmeal Aero Zip Hoodie, Grey Baby Tee & Wide Denim",
+    "title": "Oatmeal Aero Zip Hoodie, Grey Baby Tee & Wide Denim",
+    "itemIds": [
+      "KLOTH-028",
+      "KLOTH-030",
+      "KLOTH-006"
+    ],
+    "signature": "KLOTH-006|KLOTH-028|KLOTH-030",
+    "aesthetics": [
+      "Casual",
+      "Y2K",
+      "Streetwear"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Winter",
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Mountain",
+      "City holiday"
+    ],
+    "collections": [
+      "Travel & Airport",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Cozy oatmeal AERO 1987 zip hoodie thrown open over a heather-grey ribbed baby tee and wide-leg blue jeans builds an easy, ultra-comfortable airport or campus uniform.",
+    "layeringAdvice": "Zip half-up for chilly flights or wear open.",
+    "accessoryAdvice": "Finish with unowned cushioned sneakers and a roomy travel tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-070",
+    "name": "Longline Grey Waterfall Cardigan & Sage Ribbed Top",
+    "title": "Longline Grey Waterfall Cardigan & Sage Ribbed Top",
+    "itemIds": [
+      "KLOTH-027",
+      "KLOTH-050",
+      "KLOTH-094"
+    ],
+    "signature": "KLOTH-027|KLOTH-050|KLOTH-094",
+    "aesthetics": [
+      "Minimalist",
+      "Quiet Luxury",
+      "Casual",
+      "Chic"
+    ],
+    "occasions": [
+      "Office",
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Mountain"
+    ],
+    "collections": [
+      "Layered Outfits",
+      "Minimalist Capsule"
+    ],
+    "stylingExplanation": "Sage-green square-neck tortoiseshell-button top brings subtle color under the soft grey longline waterfall cardigan, tied cleanly with stone-taupe slim chinos.",
+    "layeringAdvice": "Wear open so the vertical drape of KLOTH-050 frames the button placket of KLOTH-027.",
+    "accessoryAdvice": "Needs unowned taupe loafers or clean white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-071",
+    "name": "Monsoon Cropped Denim & White Denim Trucker",
+    "title": "Monsoon Cropped Denim & White Denim Trucker",
+    "itemIds": [
+      "KLOTH-040",
+      "KLOTH-031",
+      "KLOTH-103"
+    ],
+    "signature": "KLOTH-031|KLOTH-040|KLOTH-103",
+    "aesthetics": [
+      "Casual",
+      "European Summer",
+      "Minimalist"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear",
+      "Brunch"
+    ],
+    "seasons": [
+      "Monsoon",
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Monsoon Practical",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Navy-and-white striped pocket tee paired with cropped frayed-hem mom jeans keeps hems dry above puddles, with the medium denim jacket ready for sudden showers.",
+    "layeringAdvice": "Swap KLOTH-103 for KLOTH-007 charcoal zip hoodie on humid rainy evenings.",
+    "accessoryAdvice": "Missing rain gear: pair with unowned waterproof clogs/boots and a nylon umbrella/tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-072",
+    "name": "Monsoon Breezy Sage Tee & Olive Utility Cargos",
+    "title": "Monsoon Breezy Sage Tee & Olive Utility Cargos",
+    "itemIds": [
+      "KLOTH-002",
+      "KLOTH-037",
+      "KLOTH-022"
+    ],
+    "signature": "KLOTH-002|KLOTH-022|KLOTH-037",
+    "aesthetics": [
+      "Casual",
+      "Minimalist",
+      "Streetwear"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Monsoon",
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "Mountain",
+      "Countryside"
+    ],
+    "collections": [
+      "Monsoon Practical",
+      "Mountain Edit"
+    ],
+    "stylingExplanation": "Tonal earthy greens combine the breathable Zara sage crewneck tee with durable olive cargo utility trousers, layered with the heather grey Hollister zip hoodie for wet breezes.",
+    "layeringAdvice": "Tie KLOTH-022 around your shoulders when humidity spikes.",
+    "accessoryAdvice": "Needs unowned water-resistant trail sneakers or rugged boots.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-073",
+    "name": "Athleisure Ringer Tank & Black Flared Stretch Trousers",
+    "title": "Athleisure Ringer Tank & Black Flared Stretch Trousers",
+    "itemIds": [
+      "KLOTH-015",
+      "KLOTH-036",
+      "KLOTH-007"
+    ],
+    "signature": "KLOTH-007|KLOTH-015|KLOTH-036",
+    "aesthetics": [
+      "Minimalist",
+      "Streetwear",
+      "Casual"
+    ],
+    "occasions": [
+      "Gym",
+      "Sports",
+      "Everyday wear",
+      "College"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Mountain"
+    ],
+    "collections": [
+      "Travel & Airport",
+      "Gym & Athleisure"
+    ],
+    "stylingExplanation": "Crisp monochrome black-trim ribbed racerback tank pairs with sleek flared stretch trousers for Pilates, studio workouts, or comfortable long-haul transit; top with the black zip hoodie.",
+    "layeringAdvice": "Zip KLOTH-007 off once warmed up. Note: true technical sports bras and athletic leggings are missing from your wardrobe.",
+    "accessoryAdvice": "Requires unowned athletic running sneakers and a gym duffel/water bottle.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-074",
+    "name": "Short-Sleeve Grey Hoodie & Slim Stretch Athleisure",
+    "title": "Short-Sleeve Grey Hoodie & Slim Stretch Athleisure",
+    "itemIds": [
+      "KLOTH-053",
+      "KLOTH-036"
+    ],
+    "signature": "KLOTH-036|KLOTH-053",
+    "aesthetics": [
+      "Casual",
+      "Streetwear"
+    ],
+    "occasions": [
+      "Gym",
+      "Sports",
+      "Everyday wear",
+      "College"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Gym & Athleisure"
+    ],
+    "stylingExplanation": "Breathable heather-grey short-sleeve pullover hoodie pairs cleanly with high-rise flared black stretch trousers for casual gym sessions or brisk outdoor walks.",
+    "layeringAdvice": "Layer KLOTH-015 racerback tank inside for ventilation.",
+    "accessoryAdvice": "Needs unowned supportive training sneakers and a baseball cap.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-075",
+    "name": "Wellness Club Cropped Tee & White Hollister Hoodie",
+    "title": "Wellness Club Cropped Tee & White Hollister Hoodie",
+    "itemIds": [
+      "KLOTH-044",
+      "KLOTH-019",
+      "KLOTH-057"
+    ],
+    "signature": "KLOTH-019|KLOTH-044|KLOTH-057",
+    "aesthetics": [
+      "Casual",
+      "Minimalist",
+      "Streetwear"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear",
+      "Gym"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn",
+      "Summer"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Travel & Airport",
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Muted stone-grey 'Health & Wellness Leisure Club' cropped tee brightens up with the white Hollister zip hoodie and classic straight-leg blue jeans.",
+    "layeringAdvice": "Swap KLOTH-057 jeans for KLOTH-036 black flared stretch pants for pure travel/airport comfort.",
+    "accessoryAdvice": "Pair with unowned clean white trainers and a canvas tote.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-076",
+    "name": "Minimalist '200%' Cream Baby Tee & Wide Black Trousers",
+    "title": "Minimalist '200%' Cream Baby Tee & Wide Black Trousers",
+    "itemIds": [
+      "KLOTH-096",
+      "KLOTH-089",
+      "KLOTH-103"
+    ],
+    "signature": "KLOTH-089|KLOTH-096|KLOTH-103",
+    "aesthetics": [
+      "Minimalist",
+      "Streetwear",
+      "Chic",
+      "Korean Fashion"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Brunch",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Versatile Looks",
+      "Minimalist Capsule"
+    ],
+    "stylingExplanation": "Minimalist micro-text cream baby tee tucked cleanly into wide black tailored trousers strikes an effortless high-low balance with the vintage denim trucker jacket.",
+    "layeringAdvice": "Drop KLOTH-103 on warm days or swap for KLOTH-100 open blazer for creative offices.",
+    "accessoryAdvice": "Needs unowned clean white leather sneakers and a black shoulder bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-077",
+    "name": "Manhattan Oatmeal Baby Tee & Straight Medium Denim",
+    "title": "Manhattan Oatmeal Baby Tee & Straight Medium Denim",
+    "itemIds": [
+      "KLOTH-048",
+      "KLOTH-021",
+      "KLOTH-084"
+    ],
+    "signature": "KLOTH-021|KLOTH-048|KLOTH-084",
+    "aesthetics": [
+      "Casual",
+      "Y2K",
+      "Vintage",
+      "Minimalist"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring",
+      "Summer"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Everyday & College"
+    ],
+    "stylingExplanation": "Tonal oatmeal 'New York City Manhattan' baby tee pairs smoothly with slim-straight faded blue denim, pulled together with the espresso corduroy jacket.",
+    "layeringAdvice": "Leave KLOTH-084 open to reveal the chest graphic cleanly.",
+    "accessoryAdvice": "Finish with unowned retro beige/white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-078",
+    "name": "Black Square-Neck Tank, Suede Jacket & Dark Trouser Jeans",
+    "title": "Black Square-Neck Tank, Suede Jacket & Dark Trouser Jeans",
+    "itemIds": [
+      "KLOTH-080",
+      "KLOTH-064",
+      "KLOTH-056"
+    ],
+    "signature": "KLOTH-056|KLOTH-064|KLOTH-080",
+    "aesthetics": [
+      "Quiet Luxury",
+      "Chic",
+      "Minimalist",
+      "Old Money"
+    ],
+    "occasions": [
+      "Dinner date",
+      "Brunch",
+      "Office",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Autumn",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Chic Capsule",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Architectural black square-neck tank anchors dark-indigo trouser jeans cleanly while the mocha faux-suede waterfall jacket adds refined tactile warmth.",
+    "layeringAdvice": "Swap KLOTH-056 for KLOTH-100 black blazer for formal meetings.",
+    "accessoryAdvice": "Pair with unowned brown or black pointed ankle boots and gold hoops.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": true,
+    "favorite": true,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-079",
+    "name": "Black Tie-Front Bolero over Cream Tank & Houndstooth",
+    "title": "Black Tie-Front Bolero over Cream Tank & Houndstooth",
+    "itemIds": [
+      "KLOTH-075",
+      "KLOTH-059",
+      "KLOTH-078"
+    ],
+    "signature": "KLOTH-059|KLOTH-075|KLOTH-078",
+    "aesthetics": [
+      "Chic",
+      "Korean Fashion",
+      "Coquette",
+      "Old Money"
+    ],
+    "occasions": [
+      "Dinner date",
+      "Brunch",
+      "Office",
+      "Casual outing"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Chic Capsule",
+      "Layered Outfits"
+    ],
+    "stylingExplanation": "Cream high-neck Zara tank peeks crisply beneath the feminine tie-front black bolero, balancing the menswear-inspired micro-houndstooth pleated trousers.",
+    "layeringAdvice": "Knot KLOTH-059 right above the natural waist so the pleats on KLOTH-078 stay sharp.",
+    "accessoryAdvice": "Finish with unowned black loafers or pointed flats.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-080",
+    "name": "Monsoon Indigo Floral Tunic & Stone Slim Chinos",
+    "title": "Monsoon Indigo Floral Tunic & Stone Slim Chinos",
+    "itemIds": [
+      "KLOTH-041",
+      "KLOTH-094"
+    ],
+    "signature": "KLOTH-041|KLOTH-094",
+    "aesthetics": [
+      "Chic",
+      "Indo-Western",
+      "Casual",
+      "Formal"
+    ],
+    "occasions": [
+      "Office",
+      "Brunch",
+      "Casual outing",
+      "Business meeting"
+    ],
+    "seasons": [
+      "Monsoon",
+      "Summer",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Monsoon Practical",
+      "Workwear"
+    ],
+    "stylingExplanation": "Breezy 3/4-sleeve navy watercolor tunic balances slim warm-stone chinos so trousers don't drag in wet weather while keeping the office silhouette sharp.",
+    "layeringAdvice": "Add KLOTH-050 heather grey cardigan in cold AC rooms.",
+    "accessoryAdvice": "Needs unowned water-friendly navy or nude flats.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-081",
+    "name": "Cream Open-Knit Crochet over Sage Tank & Denim",
+    "title": "Cream Open-Knit Crochet over Sage Tank & Denim",
+    "itemIds": [
+      "KLOTH-002",
+      "KLOTH-004",
+      "KLOTH-020"
+    ],
+    "signature": "KLOTH-002|KLOTH-004|KLOTH-020",
+    "aesthetics": [
+      "Bohemian",
+      "Casual",
+      "European Summer"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Brunch",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "Countryside",
+      "City holiday"
+    ],
+    "collections": [
+      "Layered Outfits",
+      "Bohemian Edit"
+    ],
+    "stylingExplanation": "The muted sage Zara tee glows gently through the open geometric eyelets of your cream crochet sweater, grounded by dark straight jeans.",
+    "layeringAdvice": "Swap KLOTH-002 for KLOTH-072 rosebud cami or KLOTH-101 white tank for lighter peekaboo contrast.",
+    "accessoryAdvice": "Pair with unowned tan suede clogs or crisp white sneakers.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-082",
+    "name": "Monsoon Grey Zip Hoodie, White Tank & Dark Straight Jeans",
+    "title": "Monsoon Grey Zip Hoodie, White Tank & Dark Straight Jeans",
+    "itemIds": [
+      "KLOTH-101",
+      "KLOTH-022",
+      "KLOTH-020"
+    ],
+    "signature": "KLOTH-020|KLOTH-022|KLOTH-101",
+    "aesthetics": [
+      "Casual",
+      "Minimalist",
+      "Streetwear"
+    ],
+    "occasions": [
+      "College",
+      "Casual outing",
+      "Everyday wear"
+    ],
+    "seasons": [
+      "Monsoon",
+      "Autumn",
+      "Winter",
+      "Spring"
+    ],
+    "destinationTypes": [
+      "Mountain",
+      "City holiday"
+    ],
+    "collections": [
+      "Travel & Airport",
+      "Monsoon Practical"
+    ],
+    "stylingExplanation": "Effortless three-piece formula: off-white ribbed V-neck tank under the heather-grey Hollister zip hoodie with dark straight jeans that stay polished through commutes.",
+    "layeringAdvice": "Keep KLOTH-022 unzipped for a relaxed vertical line.",
+    "accessoryAdvice": "Add unowned dark sneakers or rain-ready boots and a backpack.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 9,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-083",
+    "name": "Festive Sangeet-Brunch Block-Print Kurti & Wide Ivory Trousers",
+    "title": "Festive Sangeet-Brunch Block-Print Kurti & Wide Ivory Trousers",
+    "itemIds": [
+      "KLOTH-087",
+      "KLOTH-005"
+    ],
+    "signature": "KLOTH-005|KLOTH-087",
+    "aesthetics": [
+      "Traditional",
+      "Indo-Western",
+      "Bohemian"
+    ],
+    "occasions": [
+      "Festival",
+      "Wedding",
+      "Brunch"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Monsoon"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Indo-Western & Festive"
+    ],
+    "stylingExplanation": "Pink-and-slate Mughal floral block-print pleated kurti flows seamlessly over ivory pleated wide-leg trousers for an effortless daytime mehendi, puja, or festive brunch.",
+    "layeringAdvice": "Drape KLOTH-086 royal-blue floral lace bolero or add a missing silk dupatta for evening wedding functions.",
+    "accessoryAdvice": "Missing ethnic footwear/jewelry: complete with embroidered juttis, oxidized silver jhumkas, and a potli bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 7,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-084",
+    "name": "Embroidered White Kurti & Indigo Waistcoat Festive Edit",
+    "title": "Embroidered White Kurti & Indigo Waistcoat Festive Edit",
+    "itemIds": [
+      "KLOTH-109",
+      "KLOTH-055",
+      "KLOTH-046"
+    ],
+    "signature": "KLOTH-046|KLOTH-055|KLOTH-109",
+    "aesthetics": [
+      "Traditional",
+      "Indo-Western",
+      "Minimalist"
+    ],
+    "occasions": [
+      "Festival",
+      "Wedding",
+      "Office",
+      "Brunch"
+    ],
+    "seasons": [
+      "Summer",
+      "Spring",
+      "Autumn"
+    ],
+    "destinationTypes": [
+      "City holiday",
+      "Countryside"
+    ],
+    "collections": [
+      "Indo-Western & Festive"
+    ],
+    "stylingExplanation": "Crisp structured ecru twill trousers lend clean drape beneath the diamond-embroidered white kurti and buttoned indigo block-print waistcoat.",
+    "layeringAdvice": "Leave top waistcoat button undone to show the embroidered neckline patches.",
+    "accessoryAdvice": "Add unowned tan kolhapuris or juttis and silver bangles.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  },
+  {
+    "id": "OUTFIT-085",
+    "name": "Studio Sculpt Grey Baby Tee & Flared Stretch Pants",
+    "title": "Studio Sculpt Grey Baby Tee & Flared Stretch Pants",
+    "itemIds": [
+      "KLOTH-028",
+      "KLOTH-036",
+      "KLOTH-019"
+    ],
+    "signature": "KLOTH-019|KLOTH-028|KLOTH-036",
+    "aesthetics": [
+      "Minimalist",
+      "Casual",
+      "Streetwear"
+    ],
+    "occasions": [
+      "Gym",
+      "Sports",
+      "Everyday wear",
+      "College"
+    ],
+    "seasons": [
+      "Spring",
+      "Summer",
+      "Autumn",
+      "Winter"
+    ],
+    "destinationTypes": [
+      "City holiday"
+    ],
+    "collections": [
+      "Gym & Athleisure"
+    ],
+    "stylingExplanation": "Fitted heather-grey ribbed scoop baby tee moves smoothly with black high-rise flared stretch pants for yoga, studio classes, or sporty errands, topped with the white Hollister hoodie.",
+    "layeringAdvice": "Remove KLOTH-019 during active workouts. Note: no technical sports bras or running shoes exist in your wardrobe yet.",
+    "accessoryAdvice": "Requires unowned cushioned training sneakers and a lightweight gym bag.",
+    "completeness": "Partial",
+    "completenessNote": "Partial \u2014 No owned footwear or accessories in wardrobe yet",
+    "missingEssentials": [
+      "Footwear",
+      "Accessories"
+    ],
+    "versatilityScore": 8,
+    "isCurated": true,
+    "saved": false,
+    "favorite": false,
+    "notes": ""
+  }
+]
